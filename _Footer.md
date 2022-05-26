@@ -1,0 +1,1 @@
+> _Real power is the persistent courage to be at ease with the unsolved and the unfinished_
