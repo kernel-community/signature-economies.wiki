@@ -1,1 +1,1 @@
-Welcome to the signature-economies wiki!
+Welcome to the Signature Economies wiki!
